@@ -1,0 +1,51 @@
+﻿Agent_ID,Agent_Name,Team,Manager,Queue,Hire_Date
+A001,Joe Santos,Team A,Manager A,Claims,1/15/2024
+A002,Maria Cruz,Team A,Manager A,Benefits,2/15/2024
+A003,Man Reynaldo,Team A,Manager A,Provider,3/15/2024
+A004,Ana Garcia,Team A,Manager A,Member Services,4/15/2024
+A005,James Red,Team A,Manager A,Claims,5/15/2024
+A006,Paolo Tan,Team A,Manager A,Benefits,6/15/2024
+A007,Carlo Flores,Team A,Manager A,Provider,7/15/2024
+A008,Rico Ram,Team A,Manager A,Member Services,8/15/2024
+A009,Karen Caster,Team A,Manager A,Claims,9/15/2024
+A010,Leo Manalo,Team A,Manager A,Benefits,10/15/2024
+A011,Gracia Delos Santos,Team B,Manager B,Provider,11/15/2024
+A012,Arneil Tom Cruz,Team B,Manager B,Member Services,12/15/2024
+A013,Jessa Breyes,Team B,Manager B,Claims,1/15/2024
+A014,Kevz Garci,Team B,Manager B,Benefits,2/15/2024
+A015,Rose Lopez,Team B,Manager B,Provider,3/15/2024
+A016,Daniel Torrion,Team B,Manager B,Member Services,4/15/2024
+A017,Aira Flores,Team B,Manager B,Claims,5/15/2024
+A018,Josy Cakes,Team B,Manager B,Benefits,6/15/2024
+A019,Mikz Del Castro,Team B,Manager B,Provider,7/15/2024
+A020,Ryan Mendoza,Team B,Manager B,Member Services,8/15/2024
+A021,John Santos,Team C,Manager C,Claims,9/15/2024
+A022,Mary Dela Cruz,Team C,Manager C,Benefits,10/15/2024
+A023,Mark Reyes,Team C,Manager C,Provider,11/15/2024
+A024,Anna Garces,Team C,Manager C,Member Services,12/15/2024
+A025,Jimz Lopez,Team C,Manager C,Claims,1/15/2024
+A026,Paul Torres,Team C,Manager C,Benefits,2/15/2024
+A027,Carla Florentino,Team C,Manager C,Provider,3/15/2024
+A028,Richie Ramos,Team C,Manager C,Member Services,4/15/2024
+A029,Kim Castro,Team C,Manager C,Claims,5/15/2024
+A030,Leo Mendoza,Team C,Manager C,Benefits,6/15/2024
+A031,Grace Santos,Team D,Manager D,Provider,7/15/2024
+A032,Neil Cruz,Team D,Manager D,Member Services,8/15/2024
+A033,Jessa Reyes,Team D,Manager D,Claims,9/15/2024
+A034,Kevin Garcia,Team D,Manager D,Benefits,10/15/2024
+A035,Derik Rose,Team D,Manager D,Provider,11/15/2024
+A036,Daniel Torres,Team D,Manager D,Member Services,12/15/2024
+A037,Shaira Flores,Team D,Manager D,Claims,1/15/2024
+A038,Joshua Ramos,Team D,Manager D,Benefits,2/15/2024
+A039,Mika Castro,Team D,Manager D,Provider,3/15/2024
+A040,Byan Mend,Team D,Manager D,Member Services,4/15/2024
+A041,Jeff Saint,Team E,Manager E,Claims,5/15/2024
+A042,Mar Cruz,Team E,Manager E,Benefits,6/15/2024
+A043,Marima Breyes,Team E,Manager E,Provider,7/15/2024
+A044,Anna Gracia,Team E,Manager E,Member Services,8/15/2024
+A045,James Lopez,Team E,Manager E,Claims,9/15/2024
+A046,Paolo Torres,Team E,Manager E,Benefits,10/15/2024
+A047,Carla Flores,Team E,Manager E,Provider,11/15/2024
+A048,Rico Ramos,Team E,Manager E,Member Services,12/15/2024
+A049,Karen Castro,Team E,Manager E,Claims,1/15/2024
+A050,Ling Mecca,Team E,Manager E,Benefits,2/15/2024
